@@ -1,0 +1,7 @@
+{
+  "analyze": {
+    "defaultBranch": "main",
+    "indexOnly": true,
+    "embeddings": false
+  }
+}
